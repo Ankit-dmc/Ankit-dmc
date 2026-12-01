@@ -1,71 +1,51 @@
-### Hi there 👋 I'm Ankit
-[![GitHub](https://img.shields.io/badge/GitHub-Ankit--dmc-181717?logo=github)](https://github.com/Ankit-dmc)
-![Location](https://img.shields.io/badge/Location-Ravangla%2C%20Sikkim-blue)
-![Profile Views](https://komarev.com/ghpvc/?username=Ankit-dmc&color=blue&style=flat)
+## Hi, I'm Ankit
 
-I am a BTech student building a career in software. I like learning new things, working on projects, and getting into open source.
-- 🔭 Currently working on: Generative AI, RAG and Machine Learning projects
-- 🌱 Learning: Data Structures & Algorithms (solving LeetCode problems), C/C++
-- 👯 Open to collaborating on student and open source projects
-- ⚡ Fun fact: I build things for Sikkim too ([TourSync](https://github.com/Ankit-dmc/TourSync))
+CS undergrad at **NIT Sikkim**. I fix bugs in open-source projects, build full-stack and GenAI apps, and I'm getting into security tooling and vulnerability data.
 
-<br/>
-
-### 📊 GitHub Stats
-
-![Ankit's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ankit-dmc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit-dmc&layout=compact&theme=tokyonight&hide_border=true)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Ankit-dmc&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+- 🔧 Contributing to open source: C libraries, Python tools, security and network tooling
+- 🤖 Building with LLMs: RAG pipelines, LangChain, FastAPI
+- 🎯 Practising DSA in C ([dsa-leetcode](https://github.com/Ankit-dmc/dsa-leetcode))
 
 ---
 
-### 🚀 Projects
+### Open source
 
-| Project | What it is |
-|---------|------------|
-| [TourSync](https://github.com/Ankit-dmc/TourSync) | Sikkim tourism website |
-| [Group_3__4Real](https://github.com/Ankit-dmc/Group_3__4Real) | Fake news detection with a hybrid text and metadata model (Data Mining) |
-| [CodeHelp](https://github.com/Ankit-dmc/CodeHelp) | A small project built with Generative AI ideas |
-| [NLP](https://github.com/Ankit-dmc/NLP) | Our NLP project |
-| [food-delivery](https://github.com/Ankit-dmc/food-delivery) | Food delivery app (TypeScript) |
+**Merged**
+
+| Project | Contribution |
+|---|---|
+| [testssl.sh](https://github.com/testssl/testssl.sh) | Fixed a misspelled socket-timeout variable name (`timeount` → `timeout`) ([#3241](https://github.com/testssl/testssl.sh/pull/3241)) |
+| [pocket-bignum](https://github.com/pocket-libs/pocket-bignum) | Removed unused-function warnings in the single-header C big-number library ([#51](https://github.com/pocket-libs/pocket-bignum/pull/51)) |
+| [Lattice Fluid Dynamics](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics) | Negative OBJ face indices in the loader, reproducible `--seed` for particles and ML training ([#266](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics/pull/266), [#267](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics/pull/267), [#268](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics/pull/268)) |
+| [KhichdiBench](https://github.com/codewithcid/khichdibench) | Run CI tests on Windows and macOS ([#23](https://github.com/codewithcid/khichdibench/pull/23)) |
+| [Mergio-26](https://github.com/mergio-org/Mergio-26) | Events were stored at midnight UTC and lost most of their last day in IST ([#104](https://github.com/mergio-org/Mergio-26/pull/104)) |
+
+**In review**
+
+[scapy](https://github.com/secdev/scapy/pull/5319) (TLS 1.3 hybrid post-quantum key exchange) ·
+[Lighthouse](https://github.com/sigp/lighthouse/pull/10702) (light client regression test) ·
+[Trino](https://github.com/trinodb/trino/pull/32484) (MongoDB DELETE collation) ·
+[VulnerableCode](https://github.com/aboutcode-org/vulnerablecode/pull/2558) (curl severity scoring) ·
+[pygame-ce](https://github.com/pygame-community/pygame-ce/pull/4058) ·
+[BrogueCE](https://github.com/tmewett/BrogueCE/pull/996) ·
+[lsquic](https://github.com/litespeedtech/lsquic/pull/747) ·
+[pdfplumber](https://github.com/jsvine/pdfplumber/pull/1446)
+
+---
+
+### Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [intervue-ai](https://github.com/Ankit-dmc/intervue-ai) | AI interview simulator: adaptive questions, real-time scoring, RAG over your resume | FastAPI, React, pgvector, Docker |
+| [food-delivery-app](https://github.com/Ankit-dmc/food-delivery-app) | Full-stack food ordering with Razorpay payments and idempotent webhooks | Next.js, TypeScript, Prisma, PostgreSQL |
+| [AI text classification](https://github.com/pravesh34/AI_generated_text_classification) | Detects AI-generated text with a mixture-of-experts model (co-author) | Python, FastAPI |
+| [gen-ai-rag](https://github.com/Ankit-dmc/gen-ai-rag) | RAG pipeline and a YouTube video summarizer | LangChain, Chroma, Streamlit |
+| [Group_3__4Real](https://github.com/Ankit-dmc/Group_3__4Real) | Fake news detection with a hybrid text + metadata model | Python, scikit-learn |
+| [freeRUN](https://github.com/Ankit-dmc/freeRUN) | Running and activity tracker for iOS (in progress) | SwiftUI |
 
 ---
 
-### Programming Languages 🌐
+### Tools I use
 
-- Know/Using
-
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/c/c.png" alt="C logo" width="28">](https://en.wikipedia.org/wiki/C_(programming_language)) |
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" alt="C++ logo" width="28">](https://isocpp.org/) |
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python logo" width="28">](https://www.python.org/) |
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="JS logo" width="28">](https://developer.mozilla.org/en-US/docs/Web/JavaScript) |
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="TypeScript logo" width="28">](https://www.typescriptlang.org/) |
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="HTML logo" width="28">](https://developer.mozilla.org/en-US/docs/Web/HTML) |
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="CSS logo" width="28">](https://developer.mozilla.org/en-US/docs/Web/CSS)
-
-- Learning
-
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/jupyter-notebook/jupyter-notebook.png" alt="Jupyter logo" width="28">](https://jupyter.org/) |
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tensorflow/tensorflow.png" alt="TensorFlow logo" width="28">](https://www.tensorflow.org/) |
-[<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="React logo" width="28">](https://react.dev/)
-
-### Tools
-
-| VS Code | Git | GitHub |
-|---------|-----|--------|
-| [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" alt="vscode logo" width="28">](https://code.visualstudio.com/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="git logo" width="28">](https://git-scm.com/) | [<img src="https://raw.githubusercontent.com/Delta456/Delta456/master/img/github.png" alt="github logo" width="28">](https://github.com/) |
-
-### Other Accounts 📫
-
-You can find me and get in touch here!
-
-| [<img src="https://raw.githubusercontent.com/Delta456/Delta456/master/img/github.png" alt="github logo" width="28">](https://github.com/Ankit-dmc) |
-|---|
-
-<!-- Add more accounts here later, e.g. LinkedIn / LeetCode / Instagram:
-| [<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="linkedin logo" width="24">](https://www.linkedin.com/in/YOUR-ID/) |
--->
-
----
-⭐️ From [Ankit-dmc](https://github.com/Ankit-dmc)
+[![Tech stack](https://skillicons.dev/icons?i=c,cpp,py,ts,js,swift,react,nextjs,fastapi,postgres,prisma,docker,git,linux)](https://skillicons.dev)
