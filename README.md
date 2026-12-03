@@ -1,22 +1,12 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=180&section=header&text=Hi%2C%20I%27m%20Ankit&fontColor=ffffff&fontSize=48&fontAlignY=35&animation=fadeIn&desc=CS%20undergrad%20%C2%B7%20NIT%20Sikkim&descAlignY=58" alt="Header" />
-</p>
+## Hi, I'm Ankit
 
-<p align="center">
-  <a href="https://github.com/Ankit-dmc">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Fixing+bugs+in+open-source+projects;Building+full-stack+and+GenAI+apps;Getting+into+security+tooling;ML+algorithms+from+scratch+on+Kaggle" alt="Typing intro" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=800&color=38BDF8&vCenter=true&width=500&lines=Fixing+bugs+in+open-source+projects;Building+full-stack+and+GenAI+apps;Getting+into+security+tooling;ML+algorithms+from+scratch+on+Kaggle" alt="Typing intro" />
 
-<p align="center">
-  <a href="https://www.kaggle.com/dmcankit"><img src="https://img.shields.io/badge/Kaggle-dmcankit-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Ankit-dmc&color=0ea5e9&style=flat&label=profile+views" alt="Profile views" />
-</p>
-
-Hi, I'm Ankit, a CS undergrad at **NIT Sikkim**. I fix bugs in open-source projects, build full-stack and GenAI apps, and I'm getting into security tooling and vulnerability data.
+CS undergrad at **NIT Sikkim**. I fix bugs in open-source projects, build full-stack and GenAI apps, and I'm getting into security tooling and vulnerability data.
 
 - 🔧 Contributing to open source: C libraries, Python tools, security and network tooling
 - 🤖 Building with LLMs: RAG pipelines, LangChain, FastAPI
+- 📊 ML notebooks on [Kaggle](https://www.kaggle.com/dmcankit)
 - 🎯 Practising DSA in C ([dsa-leetcode](https://github.com/Ankit-dmc/dsa-leetcode))
 
 ---
@@ -66,15 +56,9 @@ Hi, I'm Ankit, a CS undergrad at **NIT Sikkim**. I fix bugs in open-source proje
 
 ---
 
-### Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ankit-dmc&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+### Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ankit-dmc/Ankit-dmc/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/Ankit-dmc/Ankit-dmc/output/snake.svg" alt="Snake eating my contribution graph" />
 </picture>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="" />
