@@ -7,7 +7,7 @@ CS undergrad at **NIT Sikkim**. I fix bugs in open-source projects, build full-s
 - 🔧 Contributing to open source: C libraries, Python tools, security and network tooling
 - 🤖 Building with LLMs: RAG pipelines, LangChain, FastAPI
 - 📊 ML notebooks on [Kaggle](https://www.kaggle.com/dmcankit)
-- 🎯 Practising DSA in C ([dsa-leetcode](https://github.com/Ankit-dmc/dsa-leetcode))
+- 🎯 Practising DSA in C
 
 ---
 
@@ -17,6 +17,9 @@ CS undergrad at **NIT Sikkim**. I fix bugs in open-source projects, build full-s
 
 | Project | Contribution |
 |---|---|
+| [Trino](https://github.com/trinodb/trino) | `DELETE` on a case-insensitive MongoDB collection removed rows the filter didn't match ([#32484](https://github.com/trinodb/trino/pull/32484)) |
+| [lsquic](https://github.com/litespeedtech/lsquic) | The HTTP/3 control-stream parser could read past the end of a frame ([#747](https://github.com/litespeedtech/lsquic/pull/747)) |
+| [BrogueCE](https://github.com/BrogueCE/BrogueCE) | Autoexplore and travel now steer around shallow water and bog ([#996](https://github.com/BrogueCE/BrogueCE/pull/996)) |
 | [testssl.sh](https://github.com/testssl/testssl.sh) | Fixed a misspelled socket-timeout variable name (`timeount` → `timeout`) ([#3241](https://github.com/testssl/testssl.sh/pull/3241)) |
 | [pocket-bignum](https://github.com/pocket-libs/pocket-bignum) | Removed unused-function warnings in the single-header C big-number library ([#51](https://github.com/pocket-libs/pocket-bignum/pull/51)) |
 | [Lattice Fluid Dynamics](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics) | Negative OBJ face indices in the loader, reproducible `--seed` for particles and ML training ([#266](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics/pull/266), [#267](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics/pull/267), [#268](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics/pull/268)) |
@@ -26,12 +29,10 @@ CS undergrad at **NIT Sikkim**. I fix bugs in open-source projects, build full-s
 **In review**
 
 [scapy](https://github.com/secdev/scapy/pull/5319) (TLS 1.3 hybrid post-quantum key exchange) ·
+[VulnerableCode](https://github.com/aboutcode-org/vulnerablecode/pull/2565) (PostgreSQL affected version ranges) ·
 [Lighthouse](https://github.com/sigp/lighthouse/pull/10702) (light client regression test) ·
-[Trino](https://github.com/trinodb/trino/pull/32484) (MongoDB DELETE collation) ·
-[VulnerableCode](https://github.com/aboutcode-org/vulnerablecode/pull/2558) (curl severity scoring) ·
+[univers](https://github.com/aboutcode-org/univers/pull/243) (hashable version classes) ·
 [pygame-ce](https://github.com/pygame-community/pygame-ce/pull/4058) ·
-[BrogueCE](https://github.com/tmewett/BrogueCE/pull/996) ·
-[lsquic](https://github.com/litespeedtech/lsquic/pull/747) ·
 [pdfplumber](https://github.com/jsvine/pdfplumber/pull/1446)
 
 ---
@@ -40,7 +41,7 @@ CS undergrad at **NIT Sikkim**. I fix bugs in open-source projects, build full-s
 
 | Project | What it does | Stack |
 |---|---|---|
-| [intervue-ai](https://github.com/Ankit-dmc/intervue-ai) | AI interview simulator: adaptive questions, real-time scoring, RAG over your resume | FastAPI, React, pgvector, Docker |
+| [intervue-ai](https://github.com/Ankit-dmc/intervue-ai) | AI interview simulator: adaptive questions, per-answer scoring, uses your resume as context | FastAPI, React, TypeScript, OpenAI API |
 | [food-delivery-app](https://github.com/Ankit-dmc/food-delivery-app) | Full-stack food ordering with Razorpay payments and idempotent webhooks | Next.js, TypeScript, Prisma, PostgreSQL |
 | [AI text classification](https://github.com/pravesh34/AI_generated_text_classification) | Detects AI-generated text with a mixture-of-experts model (co-author) | Python, FastAPI |
 | [gen-ai-rag](https://github.com/Ankit-dmc/gen-ai-rag) | RAG pipeline and a YouTube video summarizer | LangChain, Chroma, Streamlit |
